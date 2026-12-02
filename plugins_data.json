@@ -158,6 +158,22 @@
     }
   },
   {
+    "repo": "deretame/Breeze-plugin-godamh",
+    "manifest": {
+      "name": "G站漫画",
+      "uuid": "ad9bf800-5615-4929-8fd2-d199901a7b2d",
+      "iconUrl": "https://godamh.com/assets/images/Logo.png",
+      "describe": "G站漫画（godamh.com）插件",
+      "version": "0.1.0",
+      "home": "https://github.com/deretame/Breeze-plugin-godamh",
+      "updateUrl": "https://api.github.com/repos/deretame/Breeze-plugin-godamh/releases/latest",
+      "npmName": "breeze-plugin-godamh",
+      "haveHome": true,
+      "haveCloudFavorite": true,
+      "breeze-plugin-github-repository": "https://github.com/deretame/Breeze-plugin-godamh"
+    }
+  },
+  {
     "repo": "deretame/Breeze-plugin-hitomi",
     "manifest": {
       "name": "hitomi",
