@@ -174,6 +174,20 @@
     }
   },
   {
+    "repo": "deretame/Breeze-plugin-hentaipaw",
+    "manifest": {
+      "name": "HentaiPaw",
+      "uuid": "8bd281ef-3369-4ef6-b73b-07f62fb75389",
+      "iconUrl": "https://hentaipaw.com/favicon.ico",
+      "describe": "HentaiPaw 漫画源插件",
+      "version": "0.1.0",
+      "home": "https://hentaipaw.com",
+      "npmName": "breeze-plugin-hentaipaw",
+      "haveHome": true,
+      "breeze-plugin-github-repository": "https://github.com/deretame/Breeze-plugin-hentaipaw"
+    }
+  },
+  {
     "repo": "deretame/Breeze-plugin-hitomi",
     "manifest": {
       "name": "hitomi",
