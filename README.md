@@ -29,6 +29,7 @@
 | [蛙漫3](https://github.com/deretame/Breeze-plugin-WaMan3) | [deretame/Breeze-plugin-WaMan3](https://github.com/deretame/Breeze-plugin-WaMan3) |
 | [再漫画](https://github.com/deretame/Breeze-plugin-zaiManHuan) | [deretame/Breeze-plugin-zaiManHuan](https://github.com/deretame/Breeze-plugin-zaiManHuan) |
 | [e-hentai](https://github.com/breeze-project-org/Breeze-plugin-ehentai) | [breeze-project-org/Breeze-plugin-ehentai](https://github.com/breeze-project-org/Breeze-plugin-ehentai) |
+| [e-hentai-checkin](https://github.com/koosq/Breeze-plugin-ehentai-checkin) | [koosq/Breeze-plugin-ehentai-checkin](https://github.com/koosq/Breeze-plugin-ehentai-checkin) |
 | [G站漫画](https://github.com/deretame/Breeze-plugin-godamh) | [deretame/Breeze-plugin-godamh](https://github.com/deretame/Breeze-plugin-godamh) |
 | [HentaiPaw](https://hentaipaw.com) | [deretame/Breeze-plugin-hentaipaw](https://github.com/deretame/Breeze-plugin-hentaipaw) |
 | [hitomi](https://hitomi.la) | [deretame/Breeze-plugin-hitomi](https://github.com/deretame/Breeze-plugin-hitomi) |
