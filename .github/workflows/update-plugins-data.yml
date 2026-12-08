@@ -2,7 +2,7 @@ name: Update Plugins Data
 
 on:
   schedule:
-    - cron: "0 * * * *"
+    - cron: "37 * * * *" # 把 0 改成 37（或其他冷门分钟数），彻底避开整点洪峰
   workflow_dispatch:
 
 permissions:
