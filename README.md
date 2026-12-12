@@ -27,6 +27,7 @@
 | [如漫画](https://github.com/deretame/Breeze-plugin-RuManHua) | [deretame/Breeze-plugin-RuManHua](https://github.com/deretame/Breeze-plugin-RuManHua) |
 | [绅士漫画](https://github.com/deretame/Breeze-plugin-shenShiManHua) | [deretame/Breeze-plugin-shenShiManHua](https://github.com/deretame/Breeze-plugin-shenShiManHua) |
 | [蛙漫3](https://github.com/deretame/Breeze-plugin-WaMan3) | [deretame/Breeze-plugin-WaMan3](https://github.com/deretame/Breeze-plugin-WaMan3) |
+| [嬉皮漫畫](https://m.hipmh.com) | [Rico957/Breeze-plugin-hipmh](https://github.com/Rico957/Breeze-plugin-hipmh) |
 | [再漫画](https://github.com/deretame/Breeze-plugin-zaiManHuan) | [deretame/Breeze-plugin-zaiManHuan](https://github.com/deretame/Breeze-plugin-zaiManHuan) |
 | [e-hentai](https://github.com/breeze-project-org/Breeze-plugin-ehentai) | [breeze-project-org/Breeze-plugin-ehentai](https://github.com/breeze-project-org/Breeze-plugin-ehentai) |
 | [e-hentai-checkin](https://github.com/koosq/Breeze-plugin-ehentai-checkin) | [koosq/Breeze-plugin-ehentai-checkin](https://github.com/koosq/Breeze-plugin-ehentai-checkin) |
