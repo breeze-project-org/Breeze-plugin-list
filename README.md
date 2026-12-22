@@ -18,6 +18,7 @@
 |------|------|
 | [包子漫画](https://github.com/deretame/Breeze-plugin-baozimh) | [deretame/Breeze-plugin-baozimh](https://github.com/deretame/Breeze-plugin-baozimh) |
 | [包子漫画 Plus](https://github.com/Enigma-Soul/Breeze-plugin-baozimh-plus) | [Enigma-Soul/Breeze-plugin-baozimh-plus](https://github.com/Enigma-Soul/Breeze-plugin-baozimh-plus) |
+| [包子漫画Fix](https://cn.webmota.com/) | [MarsAoe/Breeze-plugin-baoziFix](https://github.com/MarsAoe/Breeze-plugin-baoziFix) |
 | [哔咔漫画](https://github.com/deretame/Breeze-plugin-bikaComic) | [deretame/Breeze-plugin-bikaComic](https://github.com/deretame/Breeze-plugin-bikaComic) |
 | [禁漫天堂](https://github.com/deretame/Breeze-plugin-JmComic) | [deretame/Breeze-plugin-JmComic](https://github.com/deretame/Breeze-plugin-JmComic) |
 | [禁漫天堂(mumushu0501-boop)](https://github.com/Mumushu0501-boop/Breeze-plugin-JmComic-change) | [mumushu0501-boop/Breeze-plugin-JmComic-change](https://github.com/mumushu0501-boop/Breeze-plugin-JmComic-change) |
